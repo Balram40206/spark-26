@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box Model & Positioning</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    margin:60px 90px;
+}
+
+h1{
+    font-size:50px;
+    margin-bottom:25px;
+}
+
+h2{
+    font-size:50px;
+    margin:120px 0 25px;
+}
+
+/* Box Model */
+.box-container{
+    display:flex;
+    gap:4px;
+}
+
+.box{
+    width:175px;
+    height:280px;
+    background:#8d8d8d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:110px;
+    color:#111a38;
+    font-weight:bold;
+}
+
+/* Search Section */
+.search-box{
+    width:820px;
+    height:80px;
+    border:2px solid #999;
+    display:flex;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:0 25px;
+    font-size:28px;
+}
+
+.search-box button{
+    width:180px;
+    border:none;
+    background:#1e7be8;
+    color:#fff;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#1667c8;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BOX MODEL</h1>
+
+<div class="box-container">
+    <div class="box">7</div>
+    <div class="box">8</div>
+    <div class="box">9</div>
+</div>
+
+<h2>POSITIONING</h2>
+
+<div class="search-box">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+</div>
+
+</body>
+</html>
